@@ -1,6 +1,7 @@
 # Personal Finance Advisor Bot
 
 An educational full-stack Flask project for tracking income, expenses, monthly budgets, savings, and financial insights.
+doc 
 
 ## Features
 
